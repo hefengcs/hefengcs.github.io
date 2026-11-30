@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research writing by Feng He on AI agents and oversight.">
+  <title>Research Blog · Feng He</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="claude-code-oversight/style.css">
+  <style>
+    .blog-index {
+      width: min(760px, calc(100% - 2.25rem));
+      margin: 0 auto;
+      padding-bottom: 3rem;
+    }
+
+    .blog-index h1 { font-size: clamp(2.45rem, 6vw, 3.4rem); }
+
+    .post-listing {
+      margin-top: 2.2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .post-meta {
+      margin: 0 0 .65rem;
+      color: var(--muted);
+      font: 400 .875rem/1.4 var(--sans);
+    }
+
+    .post-listing h2 {
+      margin: 0 0 .4rem;
+      font-size: clamp(1.45rem, 3.3vw, 1.9rem);
+      letter-spacing: -.025em;
+    }
+
+    .post-listing .subtitle { font-size: 1.15rem; }
+    .post-summary { margin: .95rem 0 0; }
+  </style>
+</head>
+<body>
+  <main class="blog-index">
+    <header class="masthead">
+      <p class="site-return"><a href="/">← Back to Homepage</a></p>
+      <h1>Research Blog</h1>
+    </header>
+
+    <article class="post-listing" aria-labelledby="post-title">
+      <p class="post-meta"><time datetime="2026-11">November 2026</time> · AI Agents · Oversight</p>
+      <h2 id="post-title"><a href="claude-code-oversight/">Can Claude Detect What Another AI Breaks?</a></h2>
+      <p class="subtitle">Testing Claude's Ability to Identify Hidden Code Defects.</p>
+      <p class="post-summary">Gemini Neon introduced hidden defects into a small research codebase. An independent verifier checked each defect, and Claude was asked to find and localize it in a blind review. The pilot examines how well Claude recognizes subtle errors when explicitly asked to audit another model's changes.</p>
+    </article>
+  </main>
+</body>
+</html>
